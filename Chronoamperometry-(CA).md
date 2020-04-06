@@ -1,42 +1,49 @@
-Simulating chronoamperometry experiments with Soft Potato is very easy:
+### Single pulse
+Simulating chronoamperometry experiments with Soft Potato is very easy. Using the default parameters:
+
 ```python
-## Import required modules:
+## Import modules:
 import waveforms as wf
 import solver as sol
 import plots as plot
 
-## User parameters for the potential waveform:
-Estep = 0.5     # V, potential step
-tini = 0        # s, initial time
-ttot = 10       # s, total time
-dt = 0.1        # s, time step
+## Generate potential waveform and time arrays:
+t, E = wf.step()
 
-## User parameters for the simulation:
-n = 1           # number of electrons
-A = 1           # cm2, geometrical area
-E0 = 0          # V, standard potential
-COb = 0         # mol/cm3, bulk concentration of O
-CRb = 5e-6      # mol/cm3, bulk concentraion of R
-DO = 1e-5       # cm2/s, diffusion coefficient of O
-DR = 1e-5       # cm2/s, diffusion coefficient of R
-ks = 1e3        # cm/s, standard rate constant
-alpha = 0.5     # transfer coefficient
+## Solve:
+i, x, cR, cO = sol.fd(t, E)
 
-## Creating potential waveform:
-t, E = wf.step(Estep, tini, ttot, dt)
+## Plot:
+plot.ti(t, i)
+```
 
+### Multi pulse
+The modular design of SP allows for the simulation of any number of consecutive pulses. This is done by generating a continuous potential waveform that includes all the pulses. Assuming that each pulse will last for 1 s, the first pulse will start at t = 0 and the second pulse at _t_ = 1. To account for the different initial times of the pulses, the function _sf.step()_ contains the parameter _tini_ with a default value of 0. Then, each pulse needs to be created independently of the others and concatenated to create single continuos potential and time arrays:
+
+```python
+## Import modules:
+import waveforms as wf
+import solver as sol
+import plots as plot
+
+import numpy as np
+
+## Generate potential waveform:
+t1, E1 = wf.step(tini = 0)
+t2, E2 = wf.step(tini = 1)
+
+t = np.concatenate([t1, t2])
+E = np.concatenate([E1, E2])
+´´´
+
+Then, with the t and E arrays created, the simulation can be performed in the typical way:
+
+´´´python
 ## Solving:
-i, x, cR, cO = sol.fd(t, E, n, A, E0, COb, CRb, DO, DR, ks, alpha)
+i, x, cR, cO = fd.sol(t, E)
 
 ## Plotting:
-plot.tE(t, E) # Waveform
-plot.ti(t, i) # Chronoamperogram
-plot.xC(x, cR) # Concentration profile for R
+plot.tE(t, E)
+plot.ti(t, i)
 ```
-The previous code produces the following figures:
 
-![Potential waveform for chronoamperometry.](https://oliverrdz.xyz/wp-content/uploads/2020/04/Fig1_Et-1.png)
-
-![Chronoamperogram simulated with SP.](https://oliverrdz.xyz/wp-content/uploads/2020/04/Fig2_it.png)
-
-![Concentration profiles of species R simulated with SP.](https://oliverrdz.xyz/wp-content/uploads/2020/04/Fig3_xCR.png)
