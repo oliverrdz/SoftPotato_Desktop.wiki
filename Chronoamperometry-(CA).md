@@ -22,25 +22,25 @@ The modular design of SP allows for the simulation of any number of consecutive 
 
 ```python
 ## Import modules:
-import waveforms as wf
+import waveform as wf
 import solver as sol
 import plots as plot
-
 import numpy as np
 
-## Generate potential waveform:
+## Generate steps independently:
 t1, E1 = wf.step(tini = 0)
 t2, E2 = wf.step(tini = 1)
 
+## Concatenate to create continuos waveform
 t = np.concatenate([t1, t2])
 E = np.concatenate([E1, E2])
-´´´
+```
 
-Then, with the t and E arrays created, the simulation can be performed in the typical way:
+In this way, the solver can be called in the typical way:
 
-´´´python
+```python
 ## Solving:
-i, x, cR, cO = fd.sol(t, E)
+i, x, cR, cO = sol.fd(t, E)
 
 ## Plotting:
 plot.tE(t, E)
