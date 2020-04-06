@@ -18,7 +18,7 @@ plot.ti(t, i)
 ```
 
 ### Multi pulse
-The modular design of SP allows for the simulation of any number of consecutive pulses. This is done by generating a continuous potential waveform that includes all the pulses. Assuming that each pulse will last for 1 s, the first pulse will start at t = 0 and the second pulse at _t_ = 1. To account for the different initial times of the pulses, the function _wf.step()_ contains the parameter _tini_ with a default value of 0. Then, each pulse needs to be created independently of the others and concatenated to create single continuos potential and time arrays:
+The modular design of SP allows for the simulation of any number of consecutive pulses. This is done by generating a continuous potential waveform that includes all the pulses. Assuming that each pulse will last for 1 s, the first pulse will start at _t_ = 0 and the second pulse at _t_ = 1. To account for the different initial times of the pulses, the function _wf.step()_ contains the parameter _tini_ with a default value of 0. Then, each pulse needs to be created independently of the others and concatenated to create single continuos potential and time arrays:
 
 ```python
 ## Import modules:
