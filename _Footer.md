@@ -1,1 +1,1 @@
-For more information visit [https://oliverrdz.xyz](https://oliverrdz.xyz)
+For more information visit [oliverrdz.xyz](https://oliverrdz.xyz).
