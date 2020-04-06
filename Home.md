@@ -1,1 +1,1 @@
-Welcome to the SoftPotato wiki!
+Soft Potato is an open source electrochemistry simulator written in Python. The goal is to have a fairly robust simulator that can be used in teaching and research without the need of paying expensive licenses. 
