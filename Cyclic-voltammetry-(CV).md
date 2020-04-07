@@ -12,6 +12,7 @@ As always, import the modules and define the parameters:
 ## Import modules:
 import waveforms as wf
 import solver as sol
+import numpy as np
 
 ## Parameters, the rest of the parameters were left as defaults
 Eini = -0.7                         # V, initial potential
