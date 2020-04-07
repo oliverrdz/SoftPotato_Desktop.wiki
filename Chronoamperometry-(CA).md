@@ -1,3 +1,8 @@
+Scripts and figures used in this page:
+* Validation/Cottrell.py
+* Figs/CA_validation.png
+* Figs/CA_error.png
+
 ### Chronoamperometry
 Simulating chronoamperometry experiments with Soft Potato is very easy. Using the default parameters:
 
