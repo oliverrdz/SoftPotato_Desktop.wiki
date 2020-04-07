@@ -1,6 +1,6 @@
 Scripts and Figures used in this page:
 * Validation/Randles_Sevcik.py
-* Figs/CVs_dE5mVs.png
+* Figs/CVs_dE10mV.png
 * Figs/CVs_validation.png
 
 ### Varying scan rate
