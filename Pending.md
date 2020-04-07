@@ -2,6 +2,7 @@
 * Description of functions
 * Sampled current voltammetry page
 * Combination of sweeps and steps page
+* Data treatment page
 
 **Validation of:**
 * Multi pulse
