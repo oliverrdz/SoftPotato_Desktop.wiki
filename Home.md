@@ -32,7 +32,7 @@ t, E = wf.sweep() # creates waveform with default values
 i, X, CR, CO = sol.fd(t, E, DR = DR, DO = DO)
 
 # 5.- Plot:
-plot.iE(E, i)
+plot.iE(E, i, nFig = 1)
 
 ```
 The previous code produces the following plot:
