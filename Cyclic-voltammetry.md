@@ -63,13 +63,13 @@ for nu in range(0, nsr):
     i[:, nu], x, cR, cO = sol.fd(t[:,nu], E[:,nu], CRb = CRb, DR = DR, ks = ks)
 
 ```
-[[https://github.com/oliverrdz/SoftPotato/blob/master/Figs/CVs_dE5mVs.png | alt = CVs"]]
+[[https://github.com/oliverrdz/SoftPotato/blob/master/Figs/CVs_dE10mVs.png | alt = CVs"]]
 
 ### Validation
 To test the results of the simulation, we can compare with the Randles-Sevcik equation:
 ```python
 iP_RS = 0.4463*F*A*CRb*np.sqrt(F*sr*DR/(R*T))
 ```
-The following figure shows the plots of the maximum anodic peaks obtained from the simulation as well as the result expected according to the Randles-Sevcik equation. As a comparison, the plot shows the results with values of _dE_ of 5 and 1 mV; it can be seen that the smaller the potential step, the more precise the simulation, although with the corresponding increase in computational time (8 s against 7 min respectively).
+The following figure shows the plots of the maximum anodic peaks obtained from the simulation as well as the result expected according to the Randles-Sevcik equation. As a comparison, the plot shows the results with values of _dE_ of 10 and 1 mV; it can be seen that the smaller the potential step, the more precise the simulation, although with the corresponding increase in computational time (8 s against 7 min respectively).
 
 [[https://github.com/oliverrdz/SoftPotato/blob/master/Figs/CVs_validation.png]]
