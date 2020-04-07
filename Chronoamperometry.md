@@ -32,7 +32,7 @@ t, E = wf.step(Estep = Estep, tini = tini, ttot = 10, dt = dt)
 i, x, cR, cO = sol.fd(t, E, n = n, A = A, CRb = CRb, DR = DR)
 
 ## Plot:
-plot.ti(t, i)
+plot.it(t, i, nFig = 1)
 ```
 ### Validation
 We can use the Cottrell equation and compare it with the simulation:
