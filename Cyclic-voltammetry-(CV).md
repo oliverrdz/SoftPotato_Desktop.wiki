@@ -13,9 +13,12 @@ Eini = -0.7                         # V, initial potential
 Efin = 0.7                          # V. final potential
 dE = 0.01                           # V, potential step
 ns = 2                              # number of sweeps
+
+A = 1                               # cm2, area
 CRb = 5e-6                          # mol/cm3, bulk concentration of R
 DR = 1e-5                           # cm2/s, diffusion coefficient of R
 ks = 1e3                            # cm/s, standard rate constant
+
 F = 96485                           # C/mol, Faraday constant
 R = 8.315                           # J/mol K, Gas constant
 T = 298                             # K, Temperature
