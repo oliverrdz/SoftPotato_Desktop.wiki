@@ -10,5 +10,6 @@
 * plots
 
 **Other**
+* Data treatment
 * [Pending](https://github.com/oliverrdz/SoftPotato/wiki/Pending)
 * [Log](https://github.com/oliverrdz/SoftPotato/wiki/Log)
