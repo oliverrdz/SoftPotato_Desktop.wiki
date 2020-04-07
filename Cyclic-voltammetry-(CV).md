@@ -1,1 +1,54 @@
-### Sweeps
+### Varying scan rate
+To simulate a cyclic voltammogram with the defaul parameters it is enough to use the code shown in the [home](https://github.com/oliverrdz/SoftPotato/wiki). A more typical experiment consits on varying the scan rate to either test reversibility or knowing if the species are diffusion controlled or surface bound species. The simulation using SP involves creating an array of the different scan rates as well as iterating over them to call the solver. See the Validation folder for the full example.
+
+As always, import the modules and define the parameters:
+
+´´´python
+## Import modules:
+import waveforms as wf
+import solver as sol
+
+## Parameters, the rest of the parameters were left as defaults
+Eini = -0.7                         # V, initial potential
+Efin = 0.7                          # V. final potential
+dE = 0.01                           # V, potential step
+ns = 2                              # number of sweeps
+CRb = 5e-6                          # mol/cm3, bulk concentration of R
+DR = 1e-5                           # cm2/s, diffusion coefficient of R
+ks = 1e3                            # cm/s, standard rate constant
+F = 96485                           # C/mol, Faraday constant
+´´´
+
+Then, we need to create the array of scan rates, this can be done with:
+
+```python
+sr = np.array([0.001, 0.01, 0.1, 1])
+```
+or even better, with the _np.logspace()_ function that creates logarithmically spaced values:
+```python
+sr = np.logspace(-3, 3, 7) # Creates an array from 1 mV/s to 1kV/s logarithmically spaced
+```
+
+To generate the waveform first we need to initialise the matrices, for this, we need to know the number of elements in _t_ and _sr_ beforehand. This can be done with:
+
+```python
+Ewin = abs(Efin - Eini)             # V, potential window
+nt = int(Ewin/dE)*ns                # number of time and potential elements
+nsr = np.size(sr)                   # number of scan rates to iterate over
+
+## Create arrays with the correct shapes
+t = np.zeros([nt, nsr])             
+E = np.zeros([nt, nsr])
+i = np.zeros([nt, nsr])
+```
+
+We need to generate one potential waveform and one solution for each scan rate, this can be done by iterating:
+
+```python
+for nu in range(0, nsr):
+    t[:, nu], E[:, nu] = wf.sweep(Eini = Eini, Efin = Efin, sr = sr[nu], dE = dE, ns = ns)
+    i[:, nu], x, cr, co = sol.fd(t[:,nu], E[:,nu], CRb = CRb, DR = DR, ks = ks)
+
+```
+
+Here, we are only obtaining the current _i_ so _x_, _cR_ and _cO_ will be overwritten after every iteration, if those results are needed then the matrices with the appropriate sizes need to be created beforehand.
