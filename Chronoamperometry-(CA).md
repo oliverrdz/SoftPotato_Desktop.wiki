@@ -42,4 +42,4 @@ The  % error can be calculated as 100*(_iSimulation_ - _iCotrell_)/_iCottrell_:
 
 [[https://github.com/oliverrdz/SoftPotato/blob/master/Figs/CA_error.png]]
 
-We can see that the simulation converges at around 1 s, which with _dt_ = 0.1 as defined, corresponds to the 10th data point. That is, to ensure precision in the simulations, one should use results from the 10th point onwards.
+We can see that the simulation converges at around 1 s, which with _dt_ = 0.1 as defined, corresponds to the 10th data point (expected for finite differences). That is, to ensure precision in the simulations, one should use results from the 10th point onwards.
