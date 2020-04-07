@@ -63,7 +63,7 @@ for nu in range(0, nsr):
     i[:, nu], x, cR, cO = sol.fd(t[:,nu], E[:,nu], CRb = CRb, DR = DR, ks = ks)
 
 ```
-[[https://github.com/oliverrdz/SoftPotato/blob/master/Figs/CVs_dE10mVs.png | alt = CVs"]]
+[[https://github.com/oliverrdz/SoftPotato/blob/master/Figs/CVs_dE10mV.png | alt = CVs"]]
 
 ### Validation
 To test the results of the simulation, we can compare with the Randles-Sevcik equation:
