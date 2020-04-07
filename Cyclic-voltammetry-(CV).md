@@ -17,6 +17,8 @@ CRb = 5e-6                          # mol/cm3, bulk concentration of R
 DR = 1e-5                           # cm2/s, diffusion coefficient of R
 ks = 1e3                            # cm/s, standard rate constant
 F = 96485                           # C/mol, Faraday constant
+R = 8.315                           # J/mol K, Gas constant
+T = 298                             # K, Temperature
 ```
 
 Then, we need to create the array of scan rates, this can be done with:
