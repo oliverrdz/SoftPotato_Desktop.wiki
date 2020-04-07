@@ -8,3 +8,7 @@
 * waveforms
 * solver
 * plots
+
+**Other**
+* [Pending](https://github.com/oliverrdz/SoftPotato/wiki/Pending)
+* [Log](https://github.com/oliverrdz/SoftPotato/wiki/Log)
