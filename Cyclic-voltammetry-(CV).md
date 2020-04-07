@@ -1,7 +1,7 @@
 Scripts and Figures used in this page:
 * Validation/Randles_Sevcik.py
 * Figs/CVs_dE5mVs.png
-*Figs/CVs_validation.png
+* Figs/CVs_validation.png
 
 ### Varying scan rate
 To simulate a cyclic voltammogram with the defaul parameters it is enough to use the code shown in the [home](https://github.com/oliverrdz/SoftPotato/wiki). A more typical experiment consits on varying the scan rate to either test reversibility or knowing if the species are diffusion controlled or surface bound species. The simulation using SP involves creating an array of the different scan rates as well as iterating over them to call the solver. See the Validation folder for the full example.
