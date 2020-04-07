@@ -37,4 +37,4 @@ plot.Ei(E, i)
 ```
 The previous code produces the following plot:
 
-![CV simulated with SoftPotato](https://oliverrdz.xyz/wp-content/uploads/2020/04/Fig2_iE.png)
+[[https://github.com/oliverrdz/SoftPotato/blob/master/Figs/CV_home.png|alt=Cyclic voltammogram.]]
