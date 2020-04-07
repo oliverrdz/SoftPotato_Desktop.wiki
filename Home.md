@@ -37,4 +37,4 @@ plot.iE(E, i, nFig = 1)
 ```
 The previous code produces the following plot:
 
-[[https://github.com/oliverrdz/SoftPotato/blob/master/Figs/CV_home.png|alt=Cyclic voltammogram.]]
+[[https://github.com/oliverrdz/SoftPotato/blob/master/Figs/CV_home.png]]
