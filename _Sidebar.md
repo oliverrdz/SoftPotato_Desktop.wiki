@@ -3,6 +3,7 @@
 * [Cyclic voltammetry](https://github.com/oliverrdz/SoftPotato/wiki/Cyclic-voltammetry)
 * [Multi pulse](https://github.com/oliverrdz/SoftPotato/wiki/Multi-pulse)
 * [Sampled current voltammetry](https://github.com/oliverrdz/SoftPotato/wiki/Sampled-current-voltammetry)
+* [Combination of steps and sweeps](https://github.com/oliverrdz/SoftPotato/wiki/Combination-of-steps-and-sweeps)
 
 **Modules**
 * waveforms
