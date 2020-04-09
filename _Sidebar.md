@@ -1,6 +1,6 @@
 
 * [Home](https://github.com/oliverrdz/SoftPotato/wiki)
-* [Data treatment](https://github.com/oliverrdz/SoftPotato/wiki/Data-treatment)
+* [Data manipulation](https://github.com/oliverrdz/SoftPotato/wiki/Data-manipulation)
 
 ***
 
