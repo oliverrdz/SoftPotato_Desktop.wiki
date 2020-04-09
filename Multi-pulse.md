@@ -36,9 +36,9 @@ i, x, cR, cO = sol.fd(t, E)
 q = cumtrapz(i, t) # C, cumulative charge
 
 ## Plotting:
-plot.Et(t, E, nFig = 1)
-plot.it(t, i, nFig = 2)
-Plot.qt(t[1:], q, nFig = 3)
+plot.Et(t, E)
+plot.it(t, i)
+Plot.qt(t[1:], q)
 ```
 
 The previous code produces the following figures:
