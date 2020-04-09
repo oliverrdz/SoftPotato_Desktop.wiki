@@ -11,6 +11,7 @@ It requires:
 Its modular nature allows for the construction of specific potential waveforms as well as the simulation of varying parameters. The following techniques are explained in their respective wiki pages:
 + Chronoamperometry
 + Cyclic voltammetry
++ Multi pulse
 + Sampled current voltammetry
 + Combination of sweeps and steps
 
