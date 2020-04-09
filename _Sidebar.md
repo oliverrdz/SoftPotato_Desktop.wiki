@@ -1,3 +1,10 @@
+
+* [Home](https://github.com/oliverrdz/SoftPotato/wiki)
+* [Data treatment](https://github.com/oliverrdz/SoftPotato/Data-treatment)
+
+***
+
+
 **Techniques**
 * [Chronoamperometry](https://github.com/oliverrdz/SoftPotato/wiki/Chronoamperometry)
 * [Cyclic voltammetry](https://github.com/oliverrdz/SoftPotato/wiki/Cyclic-voltammetry)
@@ -11,6 +18,5 @@
 * [plots](https://github.com/oliverrdz/SoftPotato/wiki/plots)
 
 **Other**
-* Data treatment
 * [Pending](https://github.com/oliverrdz/SoftPotato/wiki/Pending)
 * [Log](https://github.com/oliverrdz/SoftPotato/wiki/Log)
