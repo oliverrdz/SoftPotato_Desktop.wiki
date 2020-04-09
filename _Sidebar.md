@@ -6,9 +6,9 @@
 * [Combination of sweeps and steps](https://github.com/oliverrdz/SoftPotato/wiki/Combination-of-sweeps-and-steps)
 
 **Modules**
-* waveforms
-* solver
-* plots
+* [waveforms](https://github.com/oliverrdz/SoftPotato/wiki/waveforms)
+* [solver](https://github.com/oliverrdz/SoftPotato/wiki/solver)
+* [plots](https://github.com/oliverrdz/SoftPotato/wiki/plots)
 
 **Other**
 * Data treatment
