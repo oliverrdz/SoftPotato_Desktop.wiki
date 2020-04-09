@@ -53,7 +53,7 @@ And plotting:
 
 plot.Et(t, E) # Waveform
 plot.it(t, i) # Chronoamperograms
-plot.iE(E.T, i.T) # SCVs
+plot.iE(E.T, i.T) # SCVs, .T transposes the matrices to have the appropriate shape for plotting
 ```
 
 [[https://github.com/oliverrdz/SoftPotato/blob/master/Figs/SCV_Et.png]]
