@@ -38,7 +38,7 @@ plt.yticks(fontsize = 14)
 plt.grid()
 plt.tight_layout()
 ax.legend(fontsize = 14)
-plt.show
+plt.show()
 ```
 
 ### Exporting plot to .png
