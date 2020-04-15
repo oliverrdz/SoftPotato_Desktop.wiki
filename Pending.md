@@ -1,7 +1,4 @@
 **Wiki:**
-* Description of functions
-* Combination of sweeps and steps page
-* Data treatment page
 
 **Validation of:**
 * Multi pulse
