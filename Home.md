@@ -6,6 +6,7 @@ Soft Potato is an open source electrochemistry simulator written in Python; it i
 It requires:
 + Python 3+
 + Numpy
++ Scipy
 + Matplotlib
 
 Its modular nature allows for the construction of specific potential waveforms as well as the simulation of varying parameters. The following techniques are explained in their respective wiki pages:
