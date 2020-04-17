@@ -38,10 +38,10 @@ fd(t, E, n=1, A=1, E0=0, COb=0, CRb=5e-06, DO=1e-05, DR=1e-05, ks=1000.0, alpha=
 
 ```python
 >>>import solver as sol
->>>help(sol.fd_)
+>>>help(sol.fd_CdRu)
 Help on function fd in module solver:
 
-fd(t, E, n=1, A=1, E0=0, COb=0, CRb=5e-06, DO=1e-05, DR=1e-05, ks=1000.0, alpha=0.5, Cd = 20e-4, Ru = 100)
+fd_CdRu(t, E, n=1, A=1, E0=0, COb=0, CRb=5e-06, DO=1e-05, DR=1e-05, ks=1000.0, alpha=0.5, Cd = 20e-4, Ru = 100)
     Solves the Randless circuit with planar diffusion using explicit finite differences.
     Returns the calculated arrays of the current (i), distance (X) and concentration profiles of O and R (CO and CR respectively)
         
