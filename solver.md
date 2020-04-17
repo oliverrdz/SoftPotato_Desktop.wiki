@@ -58,8 +58,8 @@ fd_CdRu(t, E, n=1, A=1, E0=0, COb=0, CRb=5e-06, DO=1e-05, DR=1e-05, ks=1000.0, a
     DR:     cm2/s, diffusion coefficient of species R (1e-5 cm2/s)
     ks:     cm/s, standard rate constant for electron transfer (1e3 cm/s)
     alpha:  transfer coefficient (0.5)
-    Cd:     F, capacitance
-    Ru:     ohms, solution resistance
+    Cd:     F, capacitance (20e-4 F)
+    Ru:     ohms, solution resistance (100 ohms)
     
     Returns
     -------
