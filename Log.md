@@ -1,4 +1,5 @@
 **Log:**
++ 17/Apr/2020: added a function in solver.py to simulate the Randless circuit
 + 07/Apr/2020: added Randles-Sevcik validation and Double pulse scripts
 + 06/Apr/2020: added Validation of chronoamperometry
 + 05/Apr/2020: started wiki in the GitHub repository
