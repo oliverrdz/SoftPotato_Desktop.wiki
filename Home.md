@@ -2,7 +2,7 @@ Soft Potato is an open source electrochemistry simulator written in Python; it i
 + Planar diffusion.
 + Only O present in solution at t = 0.
 + Butler-Volmer kinetics.
-+ Capacitance and solution resistance.
++ Double layer capacitance and solution resistance.
 
 It requires:
 + Python 3+
