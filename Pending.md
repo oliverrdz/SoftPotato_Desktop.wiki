@@ -10,7 +10,6 @@
 
 **Solver:**
 * Nernstian response
-* Double layer capacitance and solution resistance
 * Spherical and hemispherical diffusion
 * Adsorption
 
