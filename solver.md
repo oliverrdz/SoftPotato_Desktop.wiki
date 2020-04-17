@@ -34,6 +34,7 @@ fd(t, E, n=1, A=1, E0=0, COb=0, CRb=5e-06, DO=1e-05, DR=1e-05, ks=1000.0, alpha=
     >>>import solver as sol
     >>>i, X, CR, CO = sol.fd(t, E, n, A, E0, COb, CRb, DO, DR, ks, alpha)
 ```
+### Finite differences to solve the Randless circuit with planar diffusion
 
 ```python
 >>>import solver as sol
