@@ -1,1 +1,1 @@
-* [Home] (https://github.com/oliverrdz/SoftPotato/wiki)
+* [Home](https://github.com/oliverrdz/SoftPotato/wiki)
