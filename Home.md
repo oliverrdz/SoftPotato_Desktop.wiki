@@ -28,8 +28,13 @@ Tested with:
 + OS: PopOs
 + OS: Manjaro (XFCE, KDE)
 
+# Binaries
+The following binaries for different operating systems are available and can be ran without installing:
+* [Windows](https://github.com/oliverrdz/SoftPotato/releases/download/v1.0.0/SoftPotato-v1.0.0_Windows10.zip)
+* [Linux](https://github.com/oliverrdz/SoftPotato/releases/download/v1.0.0/SoftPotato-v1.0.0_Linux_x64.zip)
+
 # Pending:
-+ Build executable for Linux/Mac/Windows
++ Build executable for Mac
 + Change to an implicit algorithm to improve stability
 + Activate non-faradaic response
 
